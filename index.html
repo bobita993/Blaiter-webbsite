@@ -1,0 +1,257 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>BLAITER — Competitive Gaming</title>
+  <meta name="description" content="Download BLAITER, a competitive gaming platform built for serious CS2 players.">
+  <meta name="theme-color" content="#090909">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: #090909;
+      color: #fff;
+      font-family: Arial, Helvetica, sans-serif;
+      min-height: 100vh;
+    }
+
+    header {
+      height: 85px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 9%;
+      border-bottom: 1px solid #222;
+      background: #0c0c0c;
+    }
+
+    .logo {
+      font-size: 30px;
+      font-weight: 900;
+      letter-spacing: 3px;
+    }
+
+    .logo span {
+      color: #e52b35;
+    }
+
+    .status {
+      color: #999;
+      font-size: 13px;
+      letter-spacing: 1px;
+    }
+
+    .hero {
+      min-height: 690px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 80px 20px;
+      background:
+        radial-gradient(ellipse at 50% 40%, #381014 0%, #171010 30%, #090909 70%);
+    }
+
+    .tag {
+      color: #ed414a;
+      border: 1px solid #632027;
+      padding: 9px 17px;
+      font-size: 12px;
+      letter-spacing: 3px;
+      margin-bottom: 30px;
+    }
+
+    h1 {
+      font-size: clamp(65px, 12vw, 125px);
+      font-weight: 900;
+      letter-spacing: 8px;
+      line-height: 1;
+    }
+
+    h1 span {
+      color: #e52b35;
+    }
+
+    .subtitle {
+      color: #aaa;
+      font-size: 18px;
+      margin-top: 25px;
+      line-height: 1.7;
+      max-width: 580px;
+    }
+
+    .download {
+      display: inline-block;
+      margin-top: 40px;
+      padding: 19px 42px;
+      background: #e52b35;
+      color: white;
+      text-decoration: none;
+      font-weight: 900;
+      letter-spacing: 1px;
+      transition: .2s;
+      border: 1px solid #e52b35;
+    }
+
+    .download:hover {
+      background: #fff;
+      color: #e52b35;
+      transform: translateY(-3px);
+    }
+
+    .download-note {
+      color: #777;
+      font-size: 12px;
+      margin-top: 15px;
+    }
+
+    .section {
+      padding: 90px 10%;
+      text-align: center;
+      border-top: 1px solid #222;
+    }
+
+    .section h2 {
+      font-size: 32px;
+      margin-bottom: 20px;
+    }
+
+    .section p {
+      color: #999;
+      line-height: 1.8;
+      max-width: 650px;
+      margin: auto;
+    }
+
+    .steps {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-top: 40px;
+    }
+
+    .step {
+      background: #121212;
+      border: 1px solid #292929;
+      padding: 30px;
+      width: 220px;
+    }
+
+    .step strong {
+      display: block;
+      color: #e52b35;
+      font-size: 30px;
+      margin-bottom: 15px;
+    }
+
+    .step p {
+      font-size: 14px;
+    }
+
+    footer {
+      border-top: 1px solid #222;
+      padding: 30px;
+      text-align: center;
+      color: #666;
+      font-size: 12px;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        padding: 0 6%;
+      }
+
+      .status {
+        font-size: 10px;
+      }
+
+      .hero {
+        min-height: 600px;
+      }
+
+      .section {
+        padding: 65px 7%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">BLAI<span>TER</span></div>
+    <div class="status">COMPETITIVE GAMING PLATFORM</div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="tag">THE NEXT LEVEL OF COMPETITION</div>
+
+      <h1>BLAI<span>TER</span></h1>
+
+      <p class="subtitle">
+        A competitive gaming platform built for players
+        who want to take their CS2 experience further.
+      </p>
+
+      <!-- Replace the # below with your actual installer URL -->
+      <a class="download" href="#" id="downloadButton">
+        DOWNLOAD FOR WINDOWS
+      </a>
+
+      <div class="download-note">
+        Windows 10 / 11 · Installer coming soon
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>ONE DOWNLOAD. YOUR COMPETITIVE HUB.</h2>
+      <p>
+        Install BLAITER on your Windows computer.
+        Your competitive experience, account and platform
+        features will be available inside the application.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>GET STARTED</h2>
+
+      <div class="steps">
+        <div class="step">
+          <strong>01</strong>
+          <p>Download the BLAITER installer.</p>
+        </div>
+
+        <div class="step">
+          <strong>02</strong>
+          <p>Run the installer on Windows.</p>
+        </div>
+
+        <div class="step">
+          <strong>03</strong>
+          <p>Open BLAITER and get started.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    BLAITER © 2026 · All rights reserved.
+  </footer>
+
+</body>
+</html>
